@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MysteryVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="screen" id="startScreen">
+    <h1>MysteryVerse</h1>
+    <p class="tagline" id="mainText">Choose your investigation...</p>
+
+    <div class="level-grid">
+      <div class="level-card">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80" alt="Level 1">
+        <h2>Level 1</h2>
+        <p>The Abandoned House</p>
+        <button id="startBtn">Play Level 1</button>
+      </div>
+
+      <div class="level-card">
+        <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=1200&q=80" alt="Level 2">
+        <h2>Level 2</h2>
+        <p>The Forgotten Hospital</p>
+        <button id="level2Btn">Play Level 2</button>
+      </div>
+
+      <div class="level-card">
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80" alt="Level 3">
+        <h2>Level 3</h2>
+        <p>The Cursed Forest</p>
+        <button id="level3Btn">Play Level 3</button>
+      </div>
+    </div>
+
+    <div class="home-actions">
+      <button id="continueBtn">Continue</button>
+      <button id="resetSaveBtn">Reset Save</button>
+    </div>
+  </div>
+
+  <audio id="bgMusic" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7d6d4a7b88.mp3?filename=dark-ambient-110017.mp3" type="audio/mpeg">
+  </audio>
+
+  <audio id="clickSound">
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/10/audio_8c07a7d2d1.mp3?filename=click-124467.mp3" type="audio/mpeg">
+  </audio>
+
+  <script src="script.js"></script>
+  <script src="room1.js"></script>
+  <script src="room2.js"></script>
+  <script src="level2.js"></script>
+  <script src="level3.js"></script>
+</body>
+</html>
